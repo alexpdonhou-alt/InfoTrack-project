@@ -1,0 +1,7 @@
+*.vsidx
+/.vs/InfoTrack project.slnx/v18
+*.pdb
+*.cache
+*.user
+/InfoTrack project/obj
+/InfoTrack project/bin
